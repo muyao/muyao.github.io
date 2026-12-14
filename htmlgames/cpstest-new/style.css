@@ -1,13 +1,5 @@
-header {
-	margin-bottom: 2rem;
-	margin-top: 10rem;
-	text-align: center;
-}
-
-.warning {
-	color: red;
-	font-size: 2rem;
-	font-weight: bold;
+body {
+	overflow: hidden;
 }
 
 main {
@@ -16,6 +8,30 @@ main {
 }
 
 .centred {
+	position: absolute;
+	left: 0;
+	top: 0;
 	text-align: center;
-	margin-bottom: 1.5rem;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.display-container {
+	width: 100vw;
+	height: 100vh;
+}
+
+span {
+	user-select: none;
+}
+
+.display {
+	font-size: 2rem;
+	padding-bottom: 25vh;
+}
+
+#display {
+	font-size: 2.5em;
+	padding-right: 0.2em;
 }

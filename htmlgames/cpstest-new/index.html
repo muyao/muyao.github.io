@@ -11,18 +11,14 @@
 	<script src="/custom-elements.js"></script>
 </head>
 
-<body>
-	<header>
-		<p class="warning">Photosensitivity warning. Proceed at your own risk.</p>
-	</header>
+<body class="flex">
 	<main>
-		<div class="centred">
-			<a href="cpstest.html">Continue</a>
-		</div>
-		<div class="centred">
-			<a href="/">Back</a>
+		<canvas class="centred" id="click-canvas"></canvas>
+		<div class="centred display-container">
+			<span class="display"><span id="display">0</span>CPS</span>
 		</div>
 	</main>
+	<script src="main.js"></script>
 	<global-footer></global-footer>
 </body>
 
