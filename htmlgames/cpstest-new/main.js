@@ -4,6 +4,7 @@ canvas.width = window.screen.availWidth;
 canvas.height = window.screen.availHeight;
 
 let clicks = [];
+let keyup = true;
 
 function addClick(ev) {
     clicks.push({
@@ -40,6 +41,24 @@ function handleClick(ev) {
 document.addEventListener("mousedown", (ev) => {
     handleClick(ev);
 });
+
+document.addEventListener("contextmenu", (ev) => {
+    ev.preventDefault();
+});
+
+document.addEventListener("keydown", (ev) => {
+    if (ev.key === " " && keyup) {
+        keyup = false;
+        addClick({
+            x: Math.random() * canvas.width,
+            y: Math.random() * canvas.height
+        });
+    }
+});
+
+document.addEventListener("keyup", (ev) => {
+    keyup = true;
+})
 
 window.addEventListener("resize", () => {
     canvas.width = window.screen.availWidth;
